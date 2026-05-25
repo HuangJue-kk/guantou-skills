@@ -2,35 +2,51 @@
 
 Reusable AI and agent skills by Guantou.
 
-This repository collects portable skill folders that can be reused across agent setups. The goal is to keep each skill self-contained, practical, and easy to inspect.
+This repository is a growing collection of portable skill folders, prompts, and lightweight agent-facing assets. It is designed to stay platform-friendly, easy to inspect, and easy to extend over time.
 
-## Included skills
+## What lives here
 
-### `static-showcase-pages`
+- reusable skill folders under `skills/`
+- agent-specific adapters when needed, such as `agents/openai.yaml`
+- starter templates under `templates/`
 
-A skill for building polished presentation-style static websites that can replace slide decks. It focuses on:
+## Skill Index
 
-- pagination planning before implementation
-- strong visual hierarchy and responsive layout
-- lightweight HTML/CSS/JS delivery
-- browser verification instead of code-only inspection
+| Skill | Focus | Path |
+| --- | --- | --- |
+| `static-showcase-pages` | Build polished presentation-style static websites that can replace slide decks | `skills/static-showcase-pages` |
 
-Path:
-
-```text
-skills/static-showcase-pages
-```
-
-## Repository layout
+## Repository Layout
 
 ```text
 skills/
   static-showcase-pages/
     SKILL.md
-    agents/openai.yaml
+    agents/
+      openai.yaml
+
+templates/
+  skill-template/
+    SKILL.md
+    agents/
+      openai.yaml
 ```
 
-## Notes
+## Add A New Skill
 
-- This repo is platform-friendly by design, not tied to a single agent product.
-- More skills can be added over time under the `skills/` directory.
+1. Copy `templates/skill-template` into `skills/<your-skill-name>`.
+2. Update the frontmatter, name, description, and workflow in `SKILL.md`.
+3. Keep the skill self-contained and practical.
+4. Add an agent adapter only when it is actually useful.
+5. Add the new entry to the Skill Index in this README.
+
+## Conventions
+
+- Keep each skill in its own folder.
+- Prefer simple, readable structure over deep nesting.
+- Default to portable text assets first; add scripts only when they clearly help.
+- Avoid tying a skill to a single agent product unless the skill genuinely depends on it.
+
+## License
+
+This repository is released under the MIT License. See [LICENSE](./LICENSE).
