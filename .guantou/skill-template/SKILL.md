@@ -1,6 +1,6 @@
 ---
 name: your-skill-name
-description: "One-line summary of what this skill helps an AI coding agent do."
+description: "One-line summary of what this skill helps an AI agent do."
 ---
 
 # Your Skill Name

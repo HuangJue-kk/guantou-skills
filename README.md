@@ -8,7 +8,7 @@ This repository is a growing collection of portable skill folders, prompts, and 
 
 - reusable skill folders under `skills/`
 - agent-specific adapters when needed, such as `agents/openai.yaml`
-- starter templates under `templates/`
+- a private maintainer kit under `.guantou/` for creating and publishing new skills
 
 ## Skill Index
 
@@ -25,7 +25,8 @@ skills/
     agents/
       openai.yaml
 
-templates/
+.guantou/
+  NEW_SKILL_GUIDE.md
   skill-template/
     SKILL.md
     agents/
@@ -34,11 +35,12 @@ templates/
 
 ## Add A New Skill
 
-1. Copy `templates/skill-template` into `skills/<your-skill-name>`.
-2. Update the frontmatter, name, description, and workflow in `SKILL.md`.
-3. Keep the skill self-contained and practical.
-4. Add an agent adapter only when it is actually useful.
-5. Add the new entry to the Skill Index in this README.
+1. Follow `.guantou/NEW_SKILL_GUIDE.md`.
+2. Copy `.guantou/skill-template` into `skills/<your-skill-name>`.
+3. Update the frontmatter, name, description, and workflow in `SKILL.md`.
+4. Keep the skill self-contained and practical.
+5. Add an agent adapter only when it is actually useful.
+6. Add the new entry to the Skill Index in this README.
 
 ## Conventions
 
