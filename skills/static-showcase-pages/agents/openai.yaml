@@ -1,0 +1,4 @@
+interface:
+  display_name: "演示型纯前端静态页面开发Skill"
+  short_description: "把 PPT、课程、产品介绍、方法论做成可翻页的静态网页"
+  default_prompt: "Use $static-showcase-pages to build a polished presentation-style static website that can replace a PPT deck."
